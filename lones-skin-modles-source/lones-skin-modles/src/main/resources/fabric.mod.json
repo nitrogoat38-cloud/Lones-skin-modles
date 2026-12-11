@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "lonesskinmodles",
+  "version": "${version}",
+  "name": "Lones Skin Modles",
+  "description": "Switch your skin to hero-style skins, upload your own, and rebind the menu key.",
+  "authors": ["Lone"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["com.lones.skinmodles.LonesSkinModles"] },
+  "mixins": [{ "config": "lonesskinmodles.mixins.json", "environment": "client" }],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

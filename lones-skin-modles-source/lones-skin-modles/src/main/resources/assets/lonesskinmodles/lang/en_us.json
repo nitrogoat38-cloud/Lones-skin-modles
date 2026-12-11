@@ -1,0 +1,13 @@
+{
+  "key.lonesskinmodles.open": "Open Skin Menu",
+  "key.category.lonesskinmodles.main": "Lones Skin Modles",
+  "lonesskinmodles.title": "Lones Skin Modles",
+  "lonesskinmodles.upload": "Upload Skin...",
+  "lonesskinmodles.folder": "Open Skins Folder",
+  "lonesskinmodles.reset": "Reset to My Skin",
+  "lonesskinmodles.done": "Done",
+  "lonesskinmodles.prev": "< Prev",
+  "lonesskinmodles.next": "Next >",
+  "lonesskinmodles.hint": "Drag & drop a 64x64 .png here to add it. Name it *_slim.png for slim arms.",
+  "lonesskinmodles.bad": "Skin must be a 64x64 PNG"
+}
